@@ -6,7 +6,10 @@ class LoginPage(BasePage):
     def __init__(self, page):
         super().__init__(page)
         self.select = LoginSelectors(page)
-# The verify_login_page_elements method waits for the username input, password input, and login button to be visible on the page, ensuring that the page has loaded correctly before performing any actions.
+
+# The verify_login_page_elements method waits for the username input, 
+# password input, and login button to be visible on the page, ensuring that the 
+# page has loaded correctly before performing any actions.
     def verify_login_page_elements(self):
         self.select.username_input.locator.wait_for()
         self.select.password_input.locator.wait_for()
