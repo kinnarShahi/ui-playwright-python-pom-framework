@@ -15,10 +15,8 @@ This repository combines clean automation architecture, reusable components, and
 - **Page Object Model (POM)**: page classes contain method, actions and assertions only
 - **Locator separation**: selectors are stored in dedicated selector classes
 - **Custom element factory**: reusable UI components such as `BaseElement`, `Button`, 
-`Title` (WIP)
+`Title` 
 - **Clean test design**: tests delegate verification to page objects
-## Future Inhancement 
-
 - **Allure reporting**: interactive test reports with steps and screenshots
 - **GitHub Actions**: CI workflow that runs tests on push/PR and uploads reports
 
@@ -45,7 +43,7 @@ This framework is built with strong manual QA principles, helping to ensure real
 ```
 python-playwright/
 ├── .github/
-│   └── workflow.yml (WIP)
+│   └── workflow.yml
 ├── common_utils/
 │   └── page_factory/
 │       ├── base_element.py
@@ -62,7 +60,7 @@ python-playwright/
 │   │   └── test_login.py
 │   └── test_data/
 ├── conftest.py
-├── pytest.ini  (WIP)
+├── pytest.ini
 └── requirements.txt 
 ```
 
