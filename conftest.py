@@ -2,6 +2,7 @@ import pytest
 import allure
 from playwright.sync_api import sync_playwright
 from page_object.pages.login_page import LoginPage
+from page_object.pages.home_page import HomePage
 from settings import get_settings
 
 
@@ -49,6 +50,10 @@ def login_page(page) -> LoginPage:
     with allure.step("Login page setup"):
         return LoginPage(page)
 
+@pytest.fixture(scope="function")
+def home_page(page) -> HomePage:
+    with allure.step("Home page setup"):
+        return HomePage(page)
 
 
 # traccing fiture for failure only 

@@ -20,8 +20,11 @@ def test_verify_successful_login(login_page: LoginPage):
     login_page.verify_successful_login()
 
 
-@pytest.mark.smoke
+@pytest.mark.regression
 @pytest.mark.order(3)
-@allure.severity(allure.severity_level.MINOR)
-def test_verify_logout(home_page: HomePage):
+@allure.severity(allure.severity_level.NORMAL)
+def test_verify_end_to_end_workflow_login_logout(login_page: LoginPage, home_page: HomePage):
+    login_page.login("demo", "demo123")
+    login_page.verify_successful_login()
+    home_page.verify_header_title("Company name")
     home_page.verify_logout()
