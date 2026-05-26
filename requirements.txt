@@ -1,2 +1,4 @@
 pytest
+pytest-order
+allure-pytest
 playwright
